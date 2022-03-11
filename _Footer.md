@@ -1,1 +1,1 @@
-::~ Launched April 15 2022 ~::
+:: Launched April 15 2022 ::
