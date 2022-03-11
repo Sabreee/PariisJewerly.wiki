@@ -1,1 +1,0 @@
-Sign Up Now To Receive Monthly Emails About Sales And Drop Down Prices:) 
